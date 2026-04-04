@@ -24,7 +24,7 @@ _kafka_thread_lock = threading.Lock()
 
 @app.on_event("startup")
 async def _router_startup():
-    """Capture FastAPI's loop so the Kafka thread can safely dispatch."""
+    """Capture FastAPI's loop so the Kafka thread can safely dispatch.bfhjbhfhirhf rubwrfbrfbhgf rnfj"""
     init(asyncio.get_running_loop())
 
 
